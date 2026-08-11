@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a3a32" />
+  <title>AssocGenRate — оценка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page page-eval">
+    <header class="eval-top">
+      <div class="eval-top-row">
+        <p class="brand-mark small">AssocGenRate</p>
+        <button type="button" class="btn btn-ghost" id="logout-btn">Выйти</button>
+      </div>
+      <p class="progress-line" id="progress-line">Загрузка…</p>
+    </header>
+
+    <main class="eval-main" id="eval-main">
+      <p class="question" id="question">Корректна ли данная генерация?</p>
+
+      <article class="card" id="card" aria-live="polite">
+        <div class="card-field">
+          <span class="card-label">Стимул</span>
+          <p class="card-value" id="field-stimul">—</p>
+        </div>
+        <div class="card-field">
+          <span class="card-label">Генерация</span>
+          <p class="card-value" id="field-res">—</p>
+        </div>
+        <div class="card-field">
+          <span class="card-label">Перевод</span>
+          <p class="card-value" id="field-trans">—</p>
+        </div>
+      </article>
+
+      <div class="answer-buttons" id="answer-buttons">
+        <button type="button" class="btn btn-answer btn-yes" data-answer="yes">Да</button>
+        <button type="button" class="btn btn-answer btn-translate" data-answer="translate">
+          Да, но ошибка в переводе
+        </button>
+        <button type="button" class="btn btn-answer btn-no" data-answer="no">Нет</button>
+      </div>
+    </main>
+
+    <section class="done-panel" id="done-panel" hidden>
+      <h1 class="done-title">Оценка завершена</h1>
+      <p class="muted">
+        Вы оценили все доступные материалы. Свяжитесь с администратором.
+      </p>
+      <button type="button" class="btn btn-primary" id="done-logout">Выйти</button>
+    </section>
+
+    <p id="eval-error" class="form-error eval-error" hidden role="alert"></p>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/eval.js"></script>
+</body>
+</html>

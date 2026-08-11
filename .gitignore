@@ -1,0 +1,21 @@
+# Credentials and local secrets
+data/users.json
+prompt.txt
+
+# Source export (use data/materials.json instead)
+1_conc_res.csv
+
+# Runtime evaluation state
+data/progress/*
+!data/progress/.gitkeep
+data/results/*
+!data/results/.gitkeep
+
+# OS / Python junk
+.DS_Store
+__pycache__/
+*.py[cod]
+*.tmp
+*.tmp.json
+.venv/
+venv/
